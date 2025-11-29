@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>صفحتي الشخصية</title>
+    <style>
+      body {
+        background-image: url(2.jpg);
+        background-size: cover;
+        background-attachment: scroll;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+        font-size: 26px;
+        margin: 0;
+        padding: 0;
+      }
+
+      /* ====== تعديل الهيدر ====== */
+      header#main {
+        text-align: center;
+        color: mediumaquamarine;
+        background-color: #080f1e;
+        font-family: "Old Antic Decorative";
+        font-size: 58px;
+        height: 150px;
+        line-height: 150px;
+        font-weight: normal;
+      }
+
+      /* ====== النص المتحرك الحديث ====== */
+      .marquee {
+        font-family: "DecoType Naskh Extensions", Courier, monospace;
+        font-size: 30px;
+        letter-spacing: 8px;
+        color: #60ad91;
+        background-color: #080f1e;
+        white-space: nowrap;
+        overflow: hidden;
+        box-sizing: border-box;
+        border: #60ad91 ridge 5px;
+      }
+
+      .marquee span {
+        display: inline-block;
+        padding-right: 100%;
+        animation: scrollText 20s linear infinite;
+      }
+
+      @keyframes scrollText {
+        from {
+          transform: translateX(-100%);
+        }
+        to {
+          transform: translateX(100%);
+        }
+      }
+
+      /* ====== القائمة الحديثة ====== */
+      nav {
+        background-color: #080f1e;
+        text-align: center;
+        padding: 15px;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 0 15px;
+        padding: 10px 20px;
+        font-family: "Monotype Koufi", Arial, sans-serif;
+        text-decoration: none;
+        color: #60ad91;
+        background-color: #101a2f;
+        border-radius: 8px;
+        transition: all 0.3s ease;
+      }
+
+      nav a:hover {
+        background-color: #60ad91;
+        color: #080f1e;
+        font-style: italic;
+      }
+
+      section {
+        text-align: center;
+        padding: 20px;
+        margin: 20px;
+        border-radius: 10px;
+      }
+
+      #h1 {
+        background-color: #48aef2c6;
+        display: inline-block;
+        width: 200px;
+      }
+      #h2 {
+        background-color: #54db86e2;
+        display: inline-block;
+        width: 200px;
+      }
+      #h3 {
+        background-color: #dfb675a9;
+        display: inline-block;
+        width: 200px;
+      }
+
+      #about_me {
+        background-color: #c0ddf172;
+      }
+      #skills {
+        background-color: #abd1b99b;
+      }
+      #contact {
+        background-color: #d1c9bc9b;
+      }
+
+      #p1,
+      #p2,
+      ul,
+      .p3 {
+        text-align: right;
+      }
+
+      a {
+        color: #30403d;
+        text-decoration: none;
+      }
+      a#con1:hover {
+        color: #0077ff;
+        font-style: italic;
+      }
+      a#con2:hover {
+        color: #048e57;
+        font-style: italic;
+      }
+      a#con3:hover {
+        color: #8001ff;
+        font-style: italic;
+      }
+      a#con4:hover {
+        color: #1e00ff;
+        font-style: italic;
+      }
+
+      #end {
+        text-align: center;
+        font-size: 18px;
+        color: #242323;
+        font-weight: bolder;
+        font-style: italic;
+        text-decoration: underline;
+      }
+
+      .hr {
+        border: none;
+        height: 1px;
+        width: 75%;
+        background-color: blue;
+      }
+
+      /* ====== الفوتر (حقوق الصفحة) ====== */
+      footer {
+        background-color: #080f1e;
+        color: #60ad91;
+        text-align: center;
+        padding: 15px;
+        font-size: 18px;
+        margin-top: 30px;
+      }
+    </style>
+  </head>
+  <body>
+    <header id="main">بسم الله الرحمن الرحيم</header>
+
+    <div class="marquee"><span>مرحباً بكم في صفحتي الشخصية</span></div>
+
+    <nav>
+      <a href="#about_me">نبذة عنّي</a>
+      <a href="#skills">المهارات</a>
+      <a href="#contact">التواصل</a>
+    </nav>
+    <hr class="hr" />
+
+    <section id="about_me">
+      <h1 id="h1">نبذة عنّي</h1>
+      <p id="p1">
+        أنا أحمد، طالب في تخصص تقنية المعلومات أحب البرمجة وتصميم المواقع وأطمح
+        أن أكون مبرمج ومطور ويب محترف في المستقبل إن شاء الله.
+      </p>
+    </section>
+    <hr class="hr" />
+
+    <section id="skills">
+      <h1 id="h2">المهارات</h1>
+      <p id="p2">أتعلم الأن عدّة مهارات منها:</p>
+      <ul>
+        <li>HTML , CSS</li>
+        <li>C# , PYTHON</li>
+        <li>DATABASES</li>
+        <li>تصميم واجهات المستخدم</li>
+        <li>تصميم الوسائط المتعددة</li>
+        <li>استخدام برامج الأوفيس</li>
+      </ul>
+    </section>
+    <hr class="hr" />
+
+    <section id="contact">
+      <h1 id="h3">التواصل</h1>
+      <p class="p3">
+        📞 الجوال:<a id="con1" href="tel:780078144">780078144 </a>
+      </p>
+      <p class="p3">
+        💬 واتساب:<a id="con2" href="https://wa.me/967780078144">
+          راسلني على واتساب
+        </a>
+      </p>
+      <p class="p3">
+        📸 إنستقرام:<a id="con3" href="https://www.instagram.com/a_k.0.5">
+          تابعني على إنستقرام
+        </a>
+      </p>
+      <p class="p3">
+        📧 البريد الإلكتروني:
+        <a id="con4" href="mailto:aahhmmeedd780078@gmail.com">
+          aahhmmeedd780078@gmail.com
+        </a>
+      </p>
+    </section>
+    <hr class="hr" />
+
+    <p id="end">شكراَ لزيارتكم صفحتي</p>
+
+    <!-- الفوتر -->
+    <footer>© 2025 أحمد - جميع الحقوق محفوظة</footer>
+  </body>
+</html>
